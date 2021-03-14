@@ -90,5 +90,3 @@ The **Time Complexity** of all operation on a Stack is done constantly O(1).
       return 0;
   }
   ```
-
-###### Modul Struktur Data
